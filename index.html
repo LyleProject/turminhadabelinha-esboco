@@ -121,10 +121,10 @@
   </div>
   <div class="festao" aria-hidden="true"><i class="festao__luz festao__luz--a"></i><i class="festao__luz festao__luz--b"></i></div>
   <div class="pendentes" aria-hidden="true">
-    <span class="pendente pendente--1"><svg viewBox="0 0 60 78"><use href="#bola"/></svg></span>
-    <span class="pendente pendente--2"><svg viewBox="0 0 60 78"><use href="#bola"/></svg></span>
-    <span class="pendente pendente--3"><svg viewBox="0 0 60 78"><use href="#bola"/></svg></span>
-    <span class="pendente pendente--4"><svg viewBox="0 0 60 78"><use href="#bola"/></svg></span>
+    <span class="pendente pendente--1"><svg viewBox="0 0 60 78"><use class="so-natal" href="#bola-vermelha"/><use class="so-festa" href="#bola-ouro"/></svg></span>
+    <span class="pendente pendente--2"><svg viewBox="0 0 60 78"><use class="so-natal" href="#bola-ouro"/><use class="so-festa" href="#bola-perola"/></svg></span>
+    <span class="pendente pendente--3"><svg viewBox="0 0 60 78"><use class="so-natal" href="#bola-ouro"/><use class="so-festa" href="#bola-perola"/></svg></span>
+    <span class="pendente pendente--4"><svg viewBox="0 0 60 78"><use class="so-natal" href="#bola-vermelha"/><use class="so-festa" href="#bola-ouro"/></svg></span>
   </div>
 
   <div class="container">
@@ -687,21 +687,41 @@
   </div>
 </div>
 
-<!-- enfeite pendurado (bola de vidro) -->
+<!-- enfeites pendurados (bolas de vidro) -->
 <svg class="so-leitor" aria-hidden="true" focusable="false" width="0" height="0">
   <defs>
-    <radialGradient id="bola-g" cx=".34" cy=".3" r=".82"><stop offset="0" stop-color="var(--bola-1, #FF7A7A)"/><stop offset=".42" stop-color="var(--bola-2, #C81E2E)"/><stop offset="1" stop-color="var(--bola-3, #6E0B16)"/></radialGradient>
+    <radialGradient id="g-vermelha" cx=".34" cy=".3" r=".82"><stop offset="0" stop-color="#FF8A8A"/><stop offset=".42" stop-color="#C81E2E"/><stop offset="1" stop-color="#6E0B16"/></radialGradient>
+    <radialGradient id="g-ouro" cx=".34" cy=".3" r=".82"><stop offset="0" stop-color="#FFF6C8"/><stop offset=".42" stop-color="#DDA92F"/><stop offset="1" stop-color="#7A5510"/></radialGradient>
+    <radialGradient id="g-perola" cx=".34" cy=".3" r=".82"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".42" stop-color="#F3EBD3"/><stop offset="1" stop-color="#A69870"/></radialGradient>
     <linearGradient id="bola-tampa" x1="0" x2="1"><stop offset="0" stop-color="#8A6412"/><stop offset=".45" stop-color="#FFE9A0"/><stop offset="1" stop-color="#A47A1C"/></linearGradient>
     <filter id="bola-desfoque" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter>
   </defs>
-  <symbol id="bola" viewBox="0 0 60 78">
+  <symbol id="bola-vermelha" viewBox="0 0 60 78">
     <circle cx="30" cy="9" r="4.5" fill="none" stroke="url(#bola-tampa)" stroke-width="2"/>
     <rect x="24" y="12" width="12" height="9" rx="2" fill="url(#bola-tampa)"/>
-    <circle cx="30" cy="48" r="28" fill="url(#bola-g)"/>
+    <circle cx="30" cy="48" r="28" fill="url(#g-vermelha)"/>
     <path d="M8 58a26 26 0 0038 14" stroke="#fff" stroke-opacity=".25" stroke-width="2.6" fill="none" stroke-linecap="round" filter="url(#bola-desfoque)"/>
     <ellipse cx="20" cy="36" rx="9" ry="5" fill="#fff" fill-opacity=".85" transform="rotate(-32 20 36)" filter="url(#bola-desfoque)"/>
     <circle cx="16" cy="43" r="1.7" fill="#fff" fill-opacity=".9"/>
     <g fill="#fff" fill-opacity=".9" transform="translate(30 52) scale(.62)"><ellipse cx="0" cy="6" rx="8" ry="7"/><ellipse cx="-10" cy="-3" rx="3.4" ry="4.6"/><ellipse cx="-3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="10" cy="-3" rx="3.4" ry="4.6"/></g>
+  </symbol>
+  <symbol id="bola-ouro" viewBox="0 0 60 78">
+    <circle cx="30" cy="9" r="4.5" fill="none" stroke="url(#bola-tampa)" stroke-width="2"/>
+    <rect x="24" y="12" width="12" height="9" rx="2" fill="url(#bola-tampa)"/>
+    <circle cx="30" cy="48" r="28" fill="url(#g-ouro)"/>
+    <path d="M8 58a26 26 0 0038 14" stroke="#fff" stroke-opacity=".25" stroke-width="2.6" fill="none" stroke-linecap="round" filter="url(#bola-desfoque)"/>
+    <ellipse cx="20" cy="36" rx="9" ry="5" fill="#fff" fill-opacity=".85" transform="rotate(-32 20 36)" filter="url(#bola-desfoque)"/>
+    <circle cx="16" cy="43" r="1.7" fill="#fff" fill-opacity=".9"/>
+    <g fill="#fff" fill-opacity=".9" transform="translate(30 52) scale(.62)"><ellipse cx="0" cy="6" rx="8" ry="7"/><ellipse cx="-10" cy="-3" rx="3.4" ry="4.6"/><ellipse cx="-3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="10" cy="-3" rx="3.4" ry="4.6"/></g>
+  </symbol>
+  <symbol id="bola-perola" viewBox="0 0 60 78">
+    <circle cx="30" cy="9" r="4.5" fill="none" stroke="url(#bola-tampa)" stroke-width="2"/>
+    <rect x="24" y="12" width="12" height="9" rx="2" fill="url(#bola-tampa)"/>
+    <circle cx="30" cy="48" r="28" fill="url(#g-perola)"/>
+    <path d="M8 58a26 26 0 0038 14" stroke="#fff" stroke-opacity=".25" stroke-width="2.6" fill="none" stroke-linecap="round" filter="url(#bola-desfoque)"/>
+    <ellipse cx="20" cy="36" rx="9" ry="5" fill="#fff" fill-opacity=".85" transform="rotate(-32 20 36)" filter="url(#bola-desfoque)"/>
+    <circle cx="16" cy="43" r="1.7" fill="#fff" fill-opacity=".9"/>
+    <g fill="#B9871E" fill-opacity=".9" transform="translate(30 52) scale(.62)"><ellipse cx="0" cy="6" rx="8" ry="7"/><ellipse cx="-10" cy="-3" rx="3.4" ry="4.6"/><ellipse cx="-3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="3.6" cy="-9" rx="3.4" ry="4.6"/><ellipse cx="10" cy="-3" rx="3.4" ry="4.6"/></g>
   </symbol>
 </svg>
 

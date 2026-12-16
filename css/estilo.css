@@ -361,11 +361,12 @@ address { font-style: normal; }
 [data-tema="natal"] .pendentes, [data-tema="ano-novo"] .pendentes { display: block; position: absolute; left: 0; right: 0; top: 0; height: 0; z-index: 6; pointer-events: none; }
 .pendente { position: absolute; top: 58px; display: none; flex-direction: column; align-items: center; transform-origin: 50% 0; animation: balancar var(--tempo, 5s) ease-in-out infinite; }
 .pendente::before { content: ""; width: 1.5px; height: var(--fio, 70px); background: linear-gradient(180deg, rgba(240, 207, 120, 0), #F0CF78 30%, #FFF0B8); }
+[data-tema="natal"] .so-festa, [data-tema="ano-novo"] .so-natal { display: none; }
 .pendente svg { width: var(--tam, 44px); height: auto; margin-top: -3px; filter: drop-shadow(0 8px 8px rgba(6, 26, 70, .3)); }
-.pendente--1 { left: 3%; --fio: 74px; --tam: 46px; --giro: 5deg; --tempo: 5.4s; --bola-1: #FF8A8A; --bola-2: #C81E2E; --bola-3: #6E0B16; }
-.pendente--2 { left: 12%; --fio: 132px; --tam: 34px; --giro: 3.5deg; --tempo: 4.6s; --bola-1: #FFF6C8; --bola-2: #DDA92F; --bola-3: #7A5510; animation-delay: -1.2s; }
-.pendente--3 { right: 4%; --fio: 96px; --tam: 42px; --giro: 4deg; --tempo: 5s; --bola-1: #FFF6C8; --bola-2: #DDA92F; --bola-3: #7A5510; animation-delay: -2s; }
-.pendente--4 { right: 13.5%; --fio: 150px; --tam: 32px; --giro: 3deg; --tempo: 6s; --bola-1: #FF8A8A; --bola-2: #C81E2E; --bola-3: #6E0B16; animation-delay: -.6s; }
+.pendente--1 { left: 3%; --fio: 74px; --tam: 46px; --giro: 5deg; --tempo: 5.4s; }
+.pendente--2 { left: 12%; --fio: 132px; --tam: 34px; --giro: 3.5deg; --tempo: 4.6s; animation-delay: -1.2s; }
+.pendente--3 { right: 4%; --fio: 96px; --tam: 42px; --giro: 4deg; --tempo: 5s; animation-delay: -2s; }
+.pendente--4 { right: 13.5%; --fio: 150px; --tam: 32px; --giro: 3deg; --tempo: 6s; animation-delay: -.6s; }
 
 /* neve acumulada sobre molduras e cartões */
 [data-tema="natal"] .moldura::before,
@@ -398,8 +399,6 @@ address { font-style: normal; }
 [data-tema="ano-novo"] .festao { background-image: url("../img/decor/festao-ouro.png"); background-image: -webkit-image-set(url("../img/decor/festao-ouro.webp") 1x); background-image: image-set(url("../img/decor/festao-ouro.webp") type("image/webp"), url("../img/decor/festao-ouro.png") type("image/png")); filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .45)); }
 [data-tema="ano-novo"] .festao__luz--a { background-image: url("../img/decor/festao-ouro-luz-a.webp"); animation: piscar-a 2.6s ease-in-out infinite; }
 [data-tema="ano-novo"] .festao__luz--b { background-image: url("../img/decor/festao-ouro-luz-b.webp"); animation: piscar-b 2.6s ease-in-out infinite; }
-[data-tema="ano-novo"] .pendente--1, [data-tema="ano-novo"] .pendente--4 { --bola-1: #FFF6C8; --bola-2: #E3B63C; --bola-3: #7A5510; }
-[data-tema="ano-novo"] .pendente--2, [data-tema="ano-novo"] .pendente--3 { --bola-1: #FFFFFF; --bola-2: #F3EBD3; --bola-3: #A69870; }
 [data-tema="ano-novo"] .moldura { background: linear-gradient(140deg, #FFF3C4, #E3B63C 45%, #B9871E 100%); }
 [data-tema="ano-novo"] .servico--valores { background: linear-gradient(150deg, #132C6B 0%, #060F2C 100%); box-shadow: inset 0 0 0 2px #E3B63C, var(--sombra); }
 [data-tema="ano-novo"] .passo__n { background: linear-gradient(140deg, #FFEFB5, #E3B63C 50%, #B9871E); color: #3B2A05; box-shadow: 0 6px 14px rgba(185, 135, 30, .4); }
