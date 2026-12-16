@@ -117,7 +117,7 @@ address { font-style: normal; }
 
 .hero__foto { position: relative; width: min(100%, 460px); margin-inline: auto; }
 .moldura { position: relative; border-radius: var(--raio-g); background: #fff; padding: 7px; box-shadow: var(--sombra-g); transform: rotate(-1.6deg); }
-.moldura img { border-radius: calc(var(--raio-g) - 7px); width: 100%; }
+.moldura img { border-radius: calc(var(--raio-g) - 7px); width: 100%; background: #8FD9EE; }
 .selo { position: absolute; display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; background: #fff; border-radius: 999px; box-shadow: var(--sombra); font-family: var(--fonte-t); font-weight: 600; font-size: .9375rem; color: var(--marinho-3); white-space: nowrap; }
 .selo--1 { left: -6px; bottom: 26px; }
 .selo--1 .ico { color: var(--rosa-forte); }
